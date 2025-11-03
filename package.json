@@ -1,0 +1,8 @@
+{
+  "name": "my-docsify-docs",
+  "version": "1.0.0",
+  "description": "My documentation site",
+  "scripts": {
+    "serve": "docsify serve -p 3000"
+  }
+}
